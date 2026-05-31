@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+.git/
+.gitignore
+node_modules/
+dashboard-frontend/node_modules/
+*.log
+reports/
+.hypothesis/
+.pytest_cache/
